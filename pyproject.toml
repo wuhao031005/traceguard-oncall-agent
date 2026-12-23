@@ -7,7 +7,10 @@ authors = [
     { name = "wuhao031005", email = "wuhao20031005@163.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "openai>=3.76.1",
+    "python-dotenv>=1.2.4",
+]
 
 [project.scripts]
 traceguard-oncall-agent = "traceguard_oncall_agent:main"
