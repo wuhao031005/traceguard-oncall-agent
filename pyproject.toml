@@ -1,0 +1,17 @@
+[project]
+name = "traceguard-oncall-agent"
+version = "0.1.0"
+description = "AI Agent for microservice oncall troubleshooting and incident response"
+readme = "README.md"
+authors = [
+    { name = "wuhao031005", email = "wuhao20031005@163.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+traceguard-oncall-agent = "traceguard_oncall_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
