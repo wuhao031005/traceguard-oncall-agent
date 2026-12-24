@@ -30,6 +30,9 @@ class Settings(BaseSettings):
 	milvus_collection: str = "traceguard_runbooks"
 	redis_url: str = "redis://localhost:6379/0"
 
+	#mineru
+	mineru_api_key: str
+
 
 @lru_cache
 def get_settings() -> Settings:
