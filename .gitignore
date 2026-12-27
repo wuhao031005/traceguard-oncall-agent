@@ -162,8 +162,11 @@ cython_debug/
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 .idea/
 
-#原始排障 PDF
+# 排除原始排障 PDF
 data/raw_docs/
 
 #缓存目录
 .ruff_cache/
+
+#mineru解析md文件
+data/parsed_md/
