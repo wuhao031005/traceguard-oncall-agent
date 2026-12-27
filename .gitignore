@@ -170,3 +170,6 @@ data/raw_docs/
 
 #mineru解析md文件
 data/parsed_md/
+
+#清洗后的md文档
+data/cleaned_md/
