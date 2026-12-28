@@ -173,3 +173,5 @@ data/parsed_md/
 
 #清洗后的md文档
 data/cleaned_md/
+#父子切分后的
+data/chunks/
